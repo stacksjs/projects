@@ -54,16 +54,16 @@
     "prepublishOnly": "bun run build"
   },
   "dependencies": {
-    "@stacksjs/ts-cloud": "^0.7.26",
-    "@stacksjs/ts-md": "^0.1.1"
+    "@stacksjs/ts-cloud": "^0.16.162",
+    "@stacksjs/ts-md": "^0.1.5"
   },
   "devDependencies": {
     "@stacksjs/api": "workspace:*",
     "@stacksjs/cli": "workspace:*",
     "@stacksjs/config": "workspace:*",
     "@stacksjs/database": "workspace:*",
-    "@stacksjs/tlsx": "^0.13.2",
-    "better-dx": "^0.2.12",
+    "@stacksjs/tlsx": "^0.13.19",
+    "better-dx": "^0.2.45",
     "@stacksjs/dns": "workspace:*",
     "@stacksjs/enums": "workspace:*",
     "@stacksjs/env": "workspace:*",
